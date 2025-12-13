@@ -3,13 +3,13 @@ import streamlit as st
 st.title("Introduction")
 
 st.write("Google Nano Banana")
-st.image("./premium_risk_calculation.jpg", width=500)
+st.image("./Images/premium_risk_calculation.jpg", width=500)
 
 
 st.markdown("""
 Obtaining realistic and publicly accessible datasets is a major barrier to advancing actuarial research and developing open-source tools for insurance analytics. This study is oriented to a synthetic non-life insurance premium dataset generated using various Generative Models.
 
-A Conditional Gaussian Mixture Model (CGMM) has been employed as a benchmark. The methodology involved splitting the dataset into two subsets based on the "claim occurence" column. For each subset, a multivariate Gaussian Mixture Model is fitted allowing to model complex, multi-modal distributions. This benchmark was then compared with advanced Deep Learning architectures, including a Conditional Variational Autoencoder (CVAE), a Conditional Variational Autoencoder with a Transformer-based Decoder (CTVAE), and a Conditional Diffusion Model (CDF). Additionally, the GPT-5 Large Language Model was used to generate synthetic datasets through prompt instructions.
+A Conditional Gaussian Mixture Model has been employed as a benchmark. The methodology involved splitting the dataset into two subsets based on the "claim occurence" column. For each subset, a multivariate Gaussian Mixture Model is fitted allowing to model complex, multi-modal distributions. This benchmark was then compared with advanced Deep Learning architectures, including a Conditional Variational Autoencoder, a Conditional Variational Autoencoder with a Transformer-based Decoder, and a Conditional Diffusion Model. Additionally, the GPT-5.1 Large Language Model was used to generate synthetic datasets through prompt instructions.
 
 The experiments were conducted on two insurance datasets retrieved from the CASdatasets R package. In the first experiment, a portion of each complete dataset was fed into the generative models, which were asked to generate an equal length of records. In the second experiment, a smaller portion of each dataset was used, with the models asked to produce a larger number of rows, equal of the first experiment. In the final trial, the gender variable was omitted to enhance privacy.
 
