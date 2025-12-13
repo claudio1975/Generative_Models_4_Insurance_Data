@@ -14,7 +14,6 @@ from scipy.stats import ks_2samp
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
 from mpl_toolkits.mplot3d import Axes3D
-import umap
 from sklearn.linear_model import TweedieRegressor
 import shap
 from sklearn.mixture import GaussianMixture
