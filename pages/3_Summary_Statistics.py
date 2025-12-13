@@ -17,8 +17,8 @@ warnings.simplefilter(action='ignore', category=UserWarning)
 warnings.simplefilter(action='ignore', category=FutureWarning)
 
 # Load datasets
-df1 = pd.read_csv('../dataset/ausprivauto0405.csv')
-df2 = pd.read_csv('../dataset/swmotorcycle.csv')
+df1 = pd.read_csv('./data/ausprivauto0405.csv')
+df2 = pd.read_csv('./data/swmotorcycle.csv')
 
 st.title("Summary Statistics")
 
