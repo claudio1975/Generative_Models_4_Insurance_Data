@@ -4,4 +4,4 @@ seaborn==0.13.2
 numpy==2.0.2
 pandas==2.2.2
 scikit-learn==1.6.1
-shap==0.50.0
+shap==0.48.0
