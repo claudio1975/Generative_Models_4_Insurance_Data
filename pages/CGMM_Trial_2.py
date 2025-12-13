@@ -689,7 +689,7 @@ pca_visual_comparison_3d_with_saved_model(X_train, df2_synthetic, scaler, pca)
 # ### UMAP Analysis
 st.subheader('UMAP comparison')
 st.write('Examines nonlinear manifold structure and clustering behavior.')
-img = mpimg.imread('../dataset/synthetic_data_CGMM/60/umap_d2_60.png')
+img = mpimg.imread('./CGMM/umap_d2_60.png')
 fig=plt.figure(figsize=(10, 8))
 plt.imshow(img)
 plt.axis('off')
