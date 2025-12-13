@@ -222,9 +222,9 @@ def plot_glm_shap_importance(
 #-------------------
 df1=pd.read_csv('./data/ausprivauto0405.csv')
 df2=pd.read_csv('./data/swmotorcycle.csv')
-df1_synthetic=pd.read_csv('./data/CGMM/d1_cgmm_60_encod.csv')
+df1_synthetic=pd.read_csv('./CGMM/d1_cgmm_60_encod.csv')
 df1_synthetic = df1_synthetic.drop(columns=["Unnamed: 0"])
-df2_synthetic=pd.read_csv('./data/CGMM/d2_cgmm_60_encod.csv')
+df2_synthetic=pd.read_csv('./CGMM/d2_cgmm_60_encod.csv')
 df2_synthetic = df2_synthetic.drop(columns=["Unnamed: 0"])
 
 
