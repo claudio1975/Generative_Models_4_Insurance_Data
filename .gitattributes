@@ -61,3 +61,7 @@ LLM/pca_d1_80.png filter=lfs diff=lfs merge=lfs -text
 LLM/pca_d2_80.png filter=lfs diff=lfs merge=lfs -text
 LLM/umap_d1_80.png filter=lfs diff=lfs merge=lfs -text
 LLM/umap_d2_80.png filter=lfs diff=lfs merge=lfs -text
+LLM/pca_d1_gender.png filter=lfs diff=lfs merge=lfs -text
+LLM/pca_d2_gender.png filter=lfs diff=lfs merge=lfs -text
+LLM/umap_d1_gender.png filter=lfs diff=lfs merge=lfs -text
+LLM/umap_d2_gender.png filter=lfs diff=lfs merge=lfs -text
