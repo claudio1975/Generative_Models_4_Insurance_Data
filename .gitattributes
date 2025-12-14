@@ -47,3 +47,5 @@ CDM/umap_d1_60.png filter=lfs diff=lfs merge=lfs -text
 CDM/umap_d2_60.png filter=lfs diff=lfs merge=lfs -text
 CDM/umap_d1_gender.png filter=lfs diff=lfs merge=lfs -text
 CDM/umap_d2_gender.png filter=lfs diff=lfs merge=lfs -text
+CVAE/umap_d1_60.png filter=lfs diff=lfs merge=lfs -text
+CVAE/umap_d2_60.png filter=lfs diff=lfs merge=lfs -text
