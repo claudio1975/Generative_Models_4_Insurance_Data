@@ -362,7 +362,7 @@ st.subheader('PCA comparison')
 st.write('Assesses similarity in global variance structure and major latent components.')
 # Load the saved models
 scaler = load('./CTVAE/scaler_pca_model_d1_ctvae_80.pkl')
-pca = load('./CTVAE/pca_model_d1_CTVAE_80.pkl')
+pca = load('./CTVAE/pca_model_d1_ctvae_80.pkl')
 
 def pca_visual_comparison_3d_with_saved_model(real_df, synthetic_df, scaler, pca, title_suffix=""):
     assert set(real_df.columns) == set(synthetic_df.columns), "Datasets must have the same columns."
