@@ -830,7 +830,7 @@ st.write('Examines nonlinear manifold structure and clustering behavior.')
 #st.write('The plot shows that synthetic points (red) closely overlap the real data (blue), \
 #indicating the generative process preserves the global structure of the feature space. \
 #Minor deviations appear at the edges, but overall the synthetic dataset replicates key clusters well.')
-img = mpimg.imread('../dataset/synthetic_data_LLM/80/umap_d2_80.png')
+img = mpimg.imread('./LLM/umap_d2_80.png')
 fig=plt.figure(figsize=(10, 8))
 plt.imshow(img)
 plt.axis('off')
