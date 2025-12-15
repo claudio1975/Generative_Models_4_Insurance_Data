@@ -814,8 +814,8 @@ st.write('Assesses similarity in global variance structure and major latent comp
 #st.write('The synthetic points exhibit nearly identical spread, density, and boundary \
 #characteristics as the real data, with minimal outliers and no visible systematic shifts.')
 # Load the saved models
-scaler = load('./LLM/scaler_pca_model_d2_llm_80.pkl')
-pca = load('./LLM/pca_model_d2_llm_80.pkl')
+#scaler = load('./LLM/scaler_pca_model_d2_llm_80.pkl')
+#pca = load('./LLM/pca_model_d2_llm_80.pkl')
 
 img = mpimg.imread('./LLM/pca_d2_80.png')
 fig=plt.figure(figsize=(10, 8))
