@@ -884,9 +884,6 @@ d3=pd.DataFrame(results_df3, index=['dataset 2'])
 d4=pd.DataFrame(results_df4, index=['synthetic dataset 2'])
 df_tot= pd.concat([d1,d2,d3,d4])
 st.dataframe(df_tot)
-st.write("For the Frequency, the first synthetic data closely matches real data patterns, with similar train-test gaps.\
-In the second synthetic dataset the train frequency seems not fitted adeguately. For the severity, both datasets are well-aligned.\
-Overall, the synthetic data don't show degradation with gender masking variable, except for the frequency in the second dataset.")
 
 # barplot comparison
 fig, ax = plt.subplots(figsize=(9, 5))
