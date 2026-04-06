@@ -1,3 +1,4 @@
+uv
 streamlit
 matplotlib
 seaborn
