@@ -1,5 +1,5 @@
 uv
-streamlit
+streamlit==1.52.1
 matplotlib
 seaborn
 numpy
