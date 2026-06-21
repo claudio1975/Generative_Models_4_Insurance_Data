@@ -1,3 +1,3 @@
 ---
-title: Generative Models 4 Insurance Data
+Generative Models 4 Insurance Data
 ---
