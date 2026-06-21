@@ -1,4 +1,4 @@
-streamlit==1.52.1
+streamlit
 matplotlib
 seaborn
 numpy
